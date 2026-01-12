@@ -1,26 +1,56 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: 45 60% 90%; /* #F6F0D7 */
+  --foreground: 75 18% 41%; /* #89986D */
+  --card: 45 60% 95%;
+  --card-foreground: 75 18% 41%;
+  --popover: 45 60% 90%;
+  --popover-foreground: 75 18% 41%;
+  --primary: 89 28% 56%; /* #9CAB84 */
+  --primary-foreground: 45 60% 90%;
+  --secondary: 81 47% 70%; /* #C5D89D */
+  --secondary-foreground: 75 18% 41%;
+  --muted: 81 47% 75%;
+  --muted-foreground: 75 18% 50%;
+  --accent: 89 28% 56%;
+  --accent-foreground: 45 60% 90%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 45 60% 90%;
+  --border: 81 47% 80%;
+  --input: 81 47% 70%;
+  --ring: 89 28% 56%;
+  --radius: 0.5rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark {
+  --background: 75 18% 35%;
+  --foreground: 45 60% 90%;
+  --card: 75 18% 30%;
+  --card-foreground: 45 60% 90%;
+  --popover: 75 18% 30%;
+  --popover-foreground: 45 60% 90%;
+  --primary: 89 28% 56%;
+  --primary-foreground: 75 18% 20%;
+  --secondary: 81 47% 50%;
+  --secondary-foreground: 45 60% 90%;
+  --muted: 75 18% 40%;
+  --muted-foreground: 81 47% 70%;
+  --accent: 89 28% 50%;
+  --accent-foreground: 45 60% 90%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 45 60% 90%;
+  --border: 75 18% 45%;
+  --input: 75 18% 40%;
+  --ring: 89 28% 60%;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  border-color: hsl(var(--border));
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-poppins), sans-serif;
 }

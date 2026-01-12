@@ -39,3 +39,29 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# turbopack
+.turbo
+
+# ide
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
+*.swo
+*~
+
+# os files
+Thumbs.db
+
+# logs
+logs
+*.log
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# optional caches
+.npm
+.eslintcache
